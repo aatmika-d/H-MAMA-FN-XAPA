@@ -7,16 +7,16 @@
 
 An intelligent, self-improving fake news detection system that combines text, image, and propagation analysis with adaptive learning capabilities.
 
-## 🌟 Key Features
+##  Key Features
 
-- **🧠 Adaptive Intelligence**: Learns from user feedback and improves over time
-- **🔍 Multimodal Analysis**: Combines text, image, and social propagation data
-- **📊 Dynamic Confidence**: Pattern-based confidence adjustment for better accuracy
-- **🌐 Web Interface**: User-friendly Streamlit frontend with real-time feedback
-- **🔄 Continuous Learning**: Self-improving system that gets better with use
-- **📈 Health Monitoring**: Real-time model performance tracking and recommendations
+- **Adaptive Intelligence**: Learns from user feedback and improves over time
+- **Multimodal Analysis**: Combines text, image, and social propagation data
+- **Dynamic Confidence**: Pattern-based confidence adjustment for better accuracy
+- **Web Interface**: User-friendly Streamlit frontend with real-time feedback
+- **Continuous Learning**: Self-improving system that gets better with use
+- **Health Monitoring**: Real-time model performance tracking and recommendations
 
-## 🚀 Quick Start
+##  Setup
 
 ### Option 1: One-Command Setup (Recommended)
 ```powershell
@@ -50,13 +50,13 @@ streamlit run frontend.py --server.port 8501
 docker-compose up
 ```
 
-## 🌐 Access the System
+##  Access the System
 
 - **Frontend**: http://localhost:8501
 - **API Documentation**: http://localhost:8000/docs
 - **API Health**: http://localhost:8000/health
 
-## 🎯 How It Works
+##  How It Works
 
 ### 1. **Multimodal Analysis**
 - **Text Processing**: DistilBERT encoder with token-level attribution
@@ -76,7 +76,7 @@ docker-compose up
 - **Uncertainty Indicators**: Highlights what makes predictions uncertain
 - **Counterfactual Reasoning**: Explains what would change the prediction
 
-## 📊 Data Preparation
+##  Data Preparation
 
 ### Option A: Use Demo Data
 ```bash
@@ -108,7 +108,7 @@ python src/hmama/scripts/liar_to_jsonl.py --input data/raw/LIAR --output data/pr
 python src/hmama/scripts/fakenewsnet_to_jsonl.py --input data/raw/FakeNewsNet --output data/raw/fakenewsnet.jsonl
 ```
 
-## 🏋️ Training
+## Training
 
 ### Basic Training
 ```bash
@@ -125,7 +125,7 @@ python src/hmama/train/train_full.py --data data/reddit_single.jsonl --eval_data
 python src/hmama/train/train_full.py --data data/raw/fakenewsnet.jsonl --propagation data/raw/fakenewsnet_propagation.jsonl --epochs 3 --batch 8
 ```
 
-## 🔧 API Endpoints
+##  API Endpoints
 
 ### Core Endpoints
 - **`POST /predict`**: Basic prediction with confidence scores
@@ -159,7 +159,7 @@ response = requests.post("http://localhost:8000/feedback", json={
 })
 ```
 
-## 🧪 Testing & Evaluation
+##  Testing & Evaluation
 
 ### Test the Adaptive System
 ```bash
@@ -186,7 +186,7 @@ print(response.json())
 "
 ```
 
-## 🔄 Continuous Learning
+##  Continuous Learning
 
 The system learns from user feedback to improve accuracy:
 
@@ -200,7 +200,7 @@ The system learns from user feedback to improve accuracy:
 User Input → Model Prediction → User Feedback → System Learning → Improved Predictions
 ```
 
-## 📈 Performance Monitoring
+##  Performance Monitoring
 
 ### Model Health Metrics
 - **Health Score**: Overall model performance (0-1)
@@ -241,7 +241,7 @@ python src/hmama/train/train_full.py \
   --save_dir checkpoints/custom_model
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 h-mama-fn-xapa/
@@ -266,7 +266,7 @@ h-mama-fn-xapa/
 └── checkpoints/                  # Model checkpoints
 ```
 
-## 🤝 Contributing
+##  Contributing
 
 1. **Fork the repository**
 2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
@@ -290,7 +290,7 @@ black src/ frontend.py
 flake8 src/ frontend.py
 ```
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **DistilBERT**: For efficient text encoding
 - **CLIP**: For multimodal understanding
@@ -298,7 +298,7 @@ flake8 src/ frontend.py
 - **Streamlit**: For interactive web interface
 - **PyTorch**: For deep learning framework
 
-## 🔮 Roadmap
+##  Roadmap
 
 - [ ] **Multi-language Support**: Detect fake news in multiple languages
 - [ ] **Real-time Monitoring**: Live news feed analysis
@@ -311,4 +311,4 @@ flake8 src/ frontend.py
 
 ---
 
-**⭐ Star this repository if you find it helpful!**
+** Star this repository if you find it helpful!**
